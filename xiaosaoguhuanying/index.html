@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小騒孤欢迎_小騒孤欢迎品牌官网_小騒孤欢迎官方入口</title>
+<meta name="description" content="小騒孤欢迎品牌官方网站，提供小騒孤欢迎的最新资讯、精选栏目、社区互动与官方入口指引，了解小騒孤欢迎的品牌故事与使用方式。">
+<meta name="keywords" content="小騒孤欢迎,小騒孤欢迎官网,小騒孤欢迎入口">
+<meta name="author" content="小騒孤欢迎">
+<meta property="og:title" content="小騒孤欢迎_小騒孤欢迎品牌官网_小騒孤欢迎官方入口">
+<meta property="og:description" content="小騒孤欢迎品牌官方网站，提供最新资讯、精选栏目与社区互动。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+  :root{
+    --brand:#4b3fd6;
+    --brand-dark:#2f268f;
+    --brand-light:#e8e6ff;
+    --accent:#f26b4e;
+    --accent-soft:#ffe6df;
+    --ink:#1c1b2e;
+    --ink-2:#4a4863;
+    --ink-3:#76748f;
+    --line:#e2e0f0;
+    --bg:#f7f7fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(60,50,150,.10);
+    --shadow-sm:0 4px 14px rgba(60,50,150,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  ul{list-style:none}
+  .wrap{width:92%;max-width:1180px;margin:0 auto}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* ---------- Header ---------- */
+  header.site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.5px}
+  .logo:hover{text-decoration:none}
+  .logo-mark{
+    width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#8b7bff 70%);
+    color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+    box-shadow:0 6px 16px rgba(75,63,214,.35);
+  }
+  .logo em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  nav.main-nav ul{display:flex;gap:6px;align-items:center}
+  nav.main-nav a{
+    display:block;padding:8px 13px;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;outline:none}
+  .nav-toggle{
+    display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -10%,rgba(242,107,78,.18),transparent 60%),
+      radial-gradient(800px 460px at 5% 10%,rgba(139,123,255,.28),transparent 62%),
+      linear-gradient(180deg,#f3f1ff 0%,#f7f7fd 100%);
+    padding:64px 0 56px;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .tag{
+    display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    color:var(--brand-dark);font-size:.82rem;font-weight:600;padding:6px 14px;border-radius:999px;
+    box-shadow:var(--shadow-sm);
+  }
+  .tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.28;margin:20px 0 18px;letter-spacing:-.5px}
+  h1 .hl{background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{color:var(--ink-2);font-size:1.06rem;max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 26px;
+    font-weight:600;font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),#7a6bff);color:#fff;box-shadow:0 10px 24px rgba(75,63,214,.32)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(75,63,214,.4);text-decoration:none}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow-sm)}
+  .btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+  .hero-stats{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+  .hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+  .hero-stats span{font-size:.84rem;color:var(--ink-3)}
+  .hero-visual{position:relative}
+  .hero-visual img{border-radius:24px;box-shadow:0 24px 60px rgba(50,40,140,.22)}
+  .hero-badge{
+    position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:16px;padding:12px 18px;
+    box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:600;color:var(--ink-2);
+  }
+  .dot-live{width:9px;height:9px;border-radius:50%;background:#25b37a;box-shadow:0 0 0 4px rgba(37,179,122,.18)}
+
+  /* ---------- Section base ---------- */
+  section{padding:66px 0}
+  .sec-head{max-width:760px;margin-bottom:38px}
+  .sec-kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:2px;text-transform:uppercase}
+  h2{font-size:clamp(1.4rem,3vw,2rem);margin:10px 0 12px;letter-spacing:-.3px}
+  .sec-head p{color:var(--ink-2)}
+  .alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+  .about-grid img{border-radius:20px;box-shadow:var(--shadow)}
+  .about-list{display:grid;gap:16px;margin-top:24px}
+  .about-item{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow-sm)}
+  .about-item .ic{
+    width:40px;height:40px;flex:0 0 auto;border-radius:11px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand-dark);font-weight:800;
+  }
+  .about-item h3{font-size:1rem;margin-bottom:2px}
+  .about-item p{font-size:.9rem;color:var(--ink-3)}
+
+  /* ---------- Cards / filter ---------- */
+  .toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:26px}
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:8px 17px;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(75,63,214,.26)}
+  .search-box{position:relative;flex:0 0 auto;min-width:230px}
+  .search-box input{
+    width:100%;padding:11px 42px 11px 16px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.9rem;color:var(--ink);outline:none;transition:.2s;
+  }
+  .search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(75,63,214,.14)}
+  .search-box .mag{position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfcaf5}
+  .card:focus-within{border-color:var(--brand)}
+  .card-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--brand-light)}
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+  .card:hover .card-img img{transform:scale(1.05)}
+  .card-cat{
+    position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:var(--brand-dark);
+    font-size:.74rem;font-weight:700;padding:4px 11px;border-radius:999px;
+  }
+  .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card-body h3{font-size:1.06rem;line-height:1.5}
+  .card-body h3 a{color:var(--ink)}
+  .card-body h3 a:hover{color:var(--brand-dark);text-decoration:none}
+  .card-body p{font-size:.9rem;color:var(--ink-3);flex:1}
+  .card-foot{display:flex;align-items:center;gap:14px;padding-top:6px;border-top:1px dashed var(--line);margin-top:2px}
+  .act{
+    display:inline-flex;align-items:center;gap:6px;background:none;border:none;cursor:pointer;
+    color:var(--ink-3);font-size:.84rem;font-weight:600;padding:6px 2px;transition:.2s;border-radius:8px;
+  }
+  .act:hover{color:var(--brand-dark)}
+  .act:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .act.liked{color:var(--accent)}
+  .act.saved{color:var(--brand)}
+  .no-result{
+    display:none;text-align:center;padding:48px 20px;color:var(--ink-3);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .no-result strong{display:block;color:var(--ink);margin-bottom:6px;font-size:1.05rem}
+
+  /* ---------- Info list ---------- */
+  .news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:start}
+  .news-list{display:grid;gap:14px}
+  .news-item{
+    display:grid;grid-template-columns:78px 1fr;gap:16px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:18px;transition:.22s;
+  }
+  .news-item:hover{border-color:#cfcaf5;box-shadow:var(--shadow-sm)}
+  .news-date{
+    text-align:center;background:var(--brand-light);border-radius:11px;padding:8px 4px;color:var(--brand-dark);
+    align-self:start;
+  }
+  .news-date b{display:block;font-size:1.25rem;line-height:1.1}
+  .news-date span{font-size:.72rem;color:var(--ink-3)}
+  .news-item h3{font-size:1rem;margin-bottom:4px}
+  .news-item p{font-size:.88rem;color:var(--ink-3)}
+  .aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm)}
+  .aside-box h3{font-size:1.05rem;margin-bottom:14px}
+  .aside-box ul{display:grid;gap:12px}
+  .aside-box li{font-size:.9rem;color:var(--ink-2);padding-left:16px;position:relative}
+  .aside-box li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  .aside-box .btn{width:100%;justify-content:center;margin-top:18px}
+
+  /* ---------- FAQ ---------- */
+  .faq{display:grid;gap:14px;max-width:900px;margin:0 auto}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:18px 22px;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    font-size:1rem;font-weight:600;color:var(--ink);font-family:inherit;
+  }
+  .faq-q:hover{background:#fafaff}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+  .faq-q .pm{
+    flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);
+    display:grid;place-items:center;font-size:1rem;transition:.25s;font-weight:700;
+  }
+  .faq-item.open .faq-q .pm{transform:rotate(45deg);background:var(--brand);color:#fff}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-a p{padding:0 22px 20px;color:var(--ink-2);font-size:.94rem}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:linear-gradient(135deg,#2f268f,#4b3fd6 55%,#7b63e8);
+    color:#fff;border-radius:26px;padding:52px 40px;text-align:center;position:relative;overflow:hidden;
+  }
+  .cta::after{
+    content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+    background:radial-gradient(circle,rgba(242,107,78,.5),transparent 70%);
+    right:-90px;top:-110px;
+  }
+  .cta h2{color:#fff;position:relative;z-index:1}
+  .cta p{color:rgba(255,255,255,.86);max-width:36em;margin:0 auto 26px;position:relative;z-index:1}
+  .cta .btn{position:relative;z-index:1}
+  .cta .btn-light{background:#fff;color:var(--brand-dark)}
+  .cta .btn-light:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(0,0,0,.2)}
+
+  /* ---------- Footer ---------- */
+  footer.site-foot{background:#171630;color:#b9b6d6;padding:56px 0 26px;margin-top:20px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+  footer h3{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.5px}
+  footer p{font-size:.88rem;line-height:1.8}
+  footer ul{display:grid;gap:9px}
+  footer a{color:#b9b6d6;font-size:.88rem;transition:.2s}
+  footer a:hover{color:#fff;text-decoration:none}
+  .foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.12rem;margin-bottom:14px}
+  .foot-logo .logo-mark{width:34px;height:34px;font-size:.9rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.1);margin-top:38px;padding-top:22px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8a87ab;
+  }
+
+  /* ---------- Back to top & toast ---------- */
+  #toTop{
+    position:fixed;right:22px;bottom:24px;width:48px;height:48px;border-radius:50%;border:none;
+    background:linear-gradient(135deg,var(--brand),#7a6bff);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(75,63,214,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+    transition:.3s;z-index:70;display:grid;place-items:center;
+  }
+  #toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);
+    background:#1c1b2e;color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:.3s;z-index:80;
+    max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+  #toast.ok{background:#1f7a55}
+  #toast.warn{background:#b4532f}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .about-grid{grid-template-columns:1fr;gap:32px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .news-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px}
+    .head-inner{height:62px}
+    .nav-toggle{display:flex}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 16px 30px rgba(50,40,140,.12);display:none;padding:12px 4%;
+    }
+    nav.main-nav.open{display:block}
+    nav.main-nav ul{flex-direction:column;align-items:stretch;gap:4px}
+    nav.main-nav a{padding:12px 16px;border-radius:12px}
+    section{padding:48px 0}
+    .hero{padding:44px 0 40px}
+    .hero-stats{gap:22px}
+    .cards{grid-template-columns:1fr}
+    .toolbar{flex-direction:column;align-items:stretch}
+    .search-box{min-width:0}
+    .cta{padding:40px 22px;border-radius:20px}
+    .foot-grid{grid-template-columns:1fr;gap:28px}
+    .news-item{grid-template-columns:64px 1fr}
+    #toTop{right:14px;bottom:16px;width:44px;height:44px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="小騒孤欢迎 首页">
+      <span class="logo-mark" aria-hidden="true">小</span>
+      <span>小騒孤<em>欢迎</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#columns">精选栏目</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">小騒孤欢迎 · 官方品牌站</span>
+        <h1 id="hero-title">小騒孤欢迎，<span class="hl">让每一次到来都被看见</span></h1>
+        <p class="lead">小騒孤欢迎是一个以真诚迎接与长期陪伴为核心的品牌站点。我们相信，一句被认真回应的「欢迎」，能够成为人与人之间最温暖的起点。这里集合了小騒孤欢迎的品牌故事、精选栏目、日常资讯与参与方式，帮助你在最短时间里读懂我们，也读懂那份被欢迎的心意。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#columns">浏览精选栏目</a>
+          <a class="btn btn-ghost" href="#join">获取欢迎礼遇</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>18,000+</b><span>累计迎来访客</span></div>
+          <div><b>46 期</b><span>欢迎主题栏目</span></div>
+          <div><b>4.9 / 5</b><span>访客满意度评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="小騒孤欢迎团队成员在明亮空间里微笑着迎接来访者的场景" width="900" height="620" loading="eager">
+        <div class="hero-badge"><span class="dot-live" aria-hidden="true"></span>今日已有 236 位访客被欢迎</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">About</span>
+        <h2 id="about-title">小騒孤欢迎是谁：一个把迎接做细的长期品牌</h2>
+        <p>小騒孤欢迎起步于一次朴素的观察——很多人在陌生场合里，缺的不是内容，而是一句到位的欢迎。于是我们把「欢迎」拆解成可以练习、可以传递、可以被记录的表达方式，围绕它建设内容、社群与线下场景。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p style="color:var(--ink-2)">小騒孤欢迎不追求喧闹的开场，而是把注意力放在每一次真实的接触上：第一次打开页面的人、第一次进入社群的人、第一次来到线下见面的人。我们为这些「第一次」准备了明确的指引、可读的内容与友善的回应节奏，让小騒孤欢迎成为一个不需要自我介绍的入口。</p>
+          <p style="color:var(--ink-2);margin-top:14px">在过去几年里，小騒孤欢迎持续沉淀了三类资产：一套关于欢迎礼仪与表达的内容体系，一支常驻的线上答疑与陪伴团队，以及一份不断更新的访客档案与回顾。它们共同构成了小騒孤欢迎可信、可感、可复访的基础，也让品牌在不同地域、不同生活节奏的人群中保持一致的体验。</p>
+          <div class="about-list">
+            <div class="about-item">
+              <span class="ic" aria-hidden="true">迎</span>
+              <div><h3>一以贯之的迎接标准</h3><p>从第一次回应的用语，到离场时的提醒，小騒孤欢迎都给出了统一而自然的参考。</p></div>
+            </div>
+            <div class="about-item">
+              <span class="ic" aria-hidden="true">伴</span>
+              <div><h3>被记录的长期陪伴</h3><p>访客的偏好、回访节奏与反馈会以温和的方式被整理，用于改善下一次体验。</p></div>
+            </div>
+            <div class="about-item">
+              <span class="ic" aria-hidden="true">诚</span>
+              <div><h3>不夸大的品牌表达</h3><p>小騒孤欢迎只描述真实发生的事，让每一句话都能被访客现场验证。</p></div>
+            </div>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=760&q=80" alt="小騒孤欢迎品牌团队围坐交流欢迎流程细节的工作场景" width="760" height="560" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Columns -->
+  <section id="columns" class="alt-bg" aria-labelledby="columns-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Columns</span>
+        <h2 id="columns-title">小騒孤欢迎精选栏目</h2>
+        <p>我们把与「欢迎」相关的内容分成若干栏目，方便你按兴趣快速进入。你可以用下方标签筛选，也可以直接搜索栏目名称或关键词，小騒孤欢迎会即时给出匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="栏目分类筛选">
+          <button class="chip active" data-cat="all">全部栏目</button>
+          <button class="chip" data-cat="ritual">欢迎礼仪</button>
+          <button class="chip" data-cat="story">访客故事</button>
+          <button class="chip" data-cat="space">空间体验</button>
+          <button class="chip" data-cat="letter">欢迎信札</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索小騒孤欢迎栏目</label>
+          <input id="searchInput" type="search" placeholder="搜索栏目，如：礼仪、故事" autocomplete="off">
+          <span class="mag" aria-hidden="true">⌕</span>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="ritual" data-title="第一次见面时 小騒孤欢迎的三句话">
+          <div class="card-img">
+            <span class="card-cat">欢迎礼仪</span>
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="小騒孤欢迎礼仪栏目配图：两位来访者在门口相互问候握手" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3><a href="#columns">第一次见面时，小騒孤欢迎的三句话</a></h3>
+            <p>把欢迎落到语言上，需要的不是华丽辞藻，而是三句让人放松的话：确认对方被看见、说明接下来会发生什么、给出随时可退出的空间。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">328</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-title="从陌生到熟客 小騒孤欢迎访客故事">
+          <div class="card-img">
+            <span class="card-cat">访客故事</span>
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=80" alt="小騒孤欢迎访客故事栏目配图：几位朋友围坐分享初次到访经历" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3><a href="#columns">从陌生到熟客：小騒孤欢迎访客故事</a></h3>
+            <p>一位第三次回访的访客说，真正让她留下来的不是内容量，而是每一次都能被准确叫出偏好。小騒孤欢迎把这种细节当作长期功课。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">512</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="space" data-title="小騒孤欢迎空间体验 光线与停留">
+          <div class="card-img">
+            <span class="card-cat">空间体验</span>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=80" alt="小騒孤欢迎线下空间配图：自然光充足、布置简洁的接待区域" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3><a href="#columns">空间体验：小騒孤欢迎如何设计停留</a></h3>
+            <p>从入口的第一束光，到座位间的距离，小騒孤欢迎把「愿意多留一会儿」当作空间设计的核心指标，而不是装饰的附加结果。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">276</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="letter" data-title="小騒孤欢迎信札 写给第一次来的你">
+          <div class="card-img">
+            <span class="card-cat">欢迎信札</span>
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=80" alt="小騒孤欢迎信札栏目配图：桌面上摊开的信纸与钢笔" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3><a href="#columns">小騒孤欢迎信札：写给第一次来的你</a></h3>
+            <p>我们不希望你带着压力进入。这封信把规则讲清楚，也把自由留足：你可以只看不说，也可以随时提出任何问题。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">634</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ritual" data-title="离场礼仪 小騒孤欢迎的收尾功夫">
+          <div class="card-img">
+            <span class="card-cat">欢迎礼仪</span>
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=80" alt="小騒孤欢迎离场礼仪配图：访客离开时在门口挥手道别" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3><a href="#columns">离场礼仪：小騒孤欢迎的收尾功夫</a></h3>
+            <p>欢迎做得好不好，往往在告别时看得最清楚。小騒孤欢迎为离场准备了简短的提醒与回顾，让体验在结束后仍有回响。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">198</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-title="小騒孤欢迎志愿者 日常陪伴记录">
+          <div class="card-img">
+            <span class="card-cat">访客故事</span>
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" alt="小騒孤欢迎志愿者配图：团队成员在白板前讨论访客接待安排" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3><a href="#columns">小騒孤欢迎志愿者：日常陪伴记录</a></h3>
+            <p>每周有固定时段，志愿者会逐条回应新访客的问题。他们的记录构成了小騒孤欢迎最真实的一手材料，也定义了品牌的语气。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">421</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult">
+        <strong>没有找到匹配的小騒孤欢迎栏目</strong>
+        试试更短的关键词，或切换上方分类标签重新浏览。
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Updates</span>
+        <h2 id="news-title">小騒孤欢迎最新资讯与动态</h2>
+        <p>这里记录小騒孤欢迎近期发生的真实进展：栏目更新、线下开放安排、访客回访观察，以及团队对欢迎体验的持续修正。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+          <article class="news-item">
+            <div class="news-date"><b>02</b><span>2026.12</span></div>
+            <div>
+              <h3>小騒孤欢迎冬季开放时段调整</h3>
+              <p>自本月起，小騒孤欢迎线下接待时段延长至晚间，新增的傍晚时段更适合下班后到访，志愿者排班同步更新。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>21</b><span>2026.11</span></div>
+            <div>
+              <h3>「欢迎礼仪」栏目完成第四轮修订</h3>
+              <p>根据访客反馈，小騒孤欢迎重新整理了迎新用语示例，删去过于正式的表述，补充了更适合线上沟通的版本。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>09</b><span>2026.11</span></div>
+            <div>
+              <h3>访客回访率连续三个季度上升</h3>
+              <p>小騒孤欢迎统计显示，首次到访后三个月内再次回访的比例持续提升，其中「被记住偏好」是访客提及最多的原因。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>26</b><span>2026.10</span></div>
+            <div>
+              <h3>小騒孤欢迎开放新一期志愿者报名</h3>
+              <p>本期招募侧重答疑与陪伴岗位，报名者需完成一次欢迎流程共学，并由现有成员带教两周后正式参与接待。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="aside-box" aria-label="小騒孤欢迎热门标签与入口">
+          <h3>大家都在关心</h3>
+          <ul>
+            <li>第一次到访需要提前准备什么</li>
+            <li>小騒孤欢迎的接待时段与地点</li>
+            <li>如何成为小騒孤欢迎志愿者</li>
+            <li>访客偏好如何被记录与使用</li>
+            <li>欢迎信札往期内容在哪里查看</li>
+          </ul>
+          <a class="btn btn-primary" href="#faq">查看完整问答</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt-bg" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Guide</span>
+        <h2 id="guide-title">小騒孤欢迎使用指南：三步进入状态</h2>
+        <p>无论你只是路过，还是打算长期参与，小騒孤欢迎都建议按下面的节奏进入。它不复杂，但能让你少走弯路。</p>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=760&q=80" alt="小騒孤欢迎使用指南配图：访客在指引牌前了解到访流程" width="760" height="540" loading="lazy">
+        <div>
+          <div class="about-list">
+            <div class="about-item">
+              <span class="ic" aria-hidden="true">01</span>
+              <div><h3>先读一封欢迎信</h3><p>用三分钟了解小騒孤欢迎的基本规则与边界，知道自己可以做什么、不必做什么。</p></div>
+            </div>
+            <div class="about-item">
+              <span class="ic" aria-hidden="true">02</span>
+              <div><h3>选择一个入口栏目</h3><p>按兴趣进入欢迎礼仪、访客故事或空间体验，不必从头读起，小騒孤欢迎支持任意顺序。</p></div>
+            </div>
+            <div class="about-item">
+              <span class="ic" aria-hidden="true">03</span>
+              <div><h3>留下一次回应</h3><p>点赞、收藏或写下一句反馈都可以。小騒孤欢迎会把这些回应整理进下一轮体验改进中。</p></div>
+            </div>
+          </div>
+          <p style="margin-top:20px;color:var(--ink-2);font-size:.94rem">如果你时间有限，也可以直接从页面顶部的导航跳到你最关心的部分。小騒孤欢迎不设强制的浏览路径，只确保每条路径都有人回应。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于小騒孤欢迎的常见问题</h2>
+        <p>以下是访客最常提出的问题。点击问题即可展开回答，再次点击可收起。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小騒孤欢迎适合什么样的访客？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>小騒孤欢迎面向所有希望被友善接待的人。无论你是第一次了解，还是已经回访多次，都可以按自己的节奏浏览内容或参与互动。我们不会要求你完成任何前置任务，也不会因为沉默而减少回应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次到访需要准备什么？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要特别准备。小騒孤欢迎建议你提前看一眼使用指南，了解接待时段与基本流程即可。如果你有希望被记住的偏好，可以在互动时直接说明，我们会以适当方式记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小騒孤欢迎如何记录访客偏好？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们只记录你在互动中主动提供的偏好信息，用于改善下一次接待体验。记录范围克制、用途单一，且你可以随时要求删除。小騒孤欢迎不收集与接待无关的个人信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以申请成为小騒孤欢迎志愿者吗？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。小騒孤欢迎每季度开放一次报名，报名后需完成一次欢迎流程共学，并由现有成员带教。我们更看重耐心与稳定回应，而不是表达技巧。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的内容多久更新一次？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精选栏目按季度修订，资讯板块随实际进展更新，欢迎信札则在不定期的新访客高峰前补写。所有更新都会在资讯区留下记录，方便你追溯变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">现在，让小騒孤欢迎正式迎接你</h2>
+        <p>你可以先收藏本页，按自己的时间再回来；也可以直接留下一次回应，让我们的志愿者知道你已经到访。小騒孤欢迎会把每一次到来都当作第一次认真对待。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-light" href="#columns">进入精选栏目</a>
+          <button class="btn btn-primary" type="button" id="shareBtn" style="background:rgba(255,255,255,.16);box-shadow:none;border:1px solid rgba(255,255,255,.4)">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true">小</span>小騒孤欢迎</div>
+        <p>小騒孤欢迎是一个以真诚迎接与长期陪伴为核心的品牌站点，持续整理欢迎礼仪、访客故事与空间体验相关内容，让每一次到来都被看见。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#columns">精选栏目</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#columns">欢迎礼仪</a></li>
+          <li><a href="#columns">访客故事</a></li>
+          <li><a href="#columns">空间体验</a></li>
+          <li><a href="#columns">欢迎信札</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+          <li><a href="#join">欢迎礼遇</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小騒孤欢迎 · 保留所有权利</span>
+      <span>小騒孤欢迎品牌官网 · 内容更新至 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"小騒孤欢迎",
+  "alternateName":"小騒孤欢迎品牌官网",
+  "description":"小騒孤欢迎是一个以真诚迎接与长期陪伴为核心的品牌，提供欢迎礼仪、访客故事、空间体验与欢迎信札等内容。",
+  "url":"https://www.example.com/",
+  "foundingDate":"2021",
+  "slogan":"让每一次到来都被看见",
+  "sameAs":["https://www.example.com/"],
+  "logo":"https://www.example.com/logo.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小騒孤欢迎",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    navToggle.setAttribute('aria-label', open ? '展开导航菜单' : '收起导航菜单');
+    mainNav.classList.toggle('open', !open);
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg, type){
+    toastEl.textContent = msg;
+    toastEl.className = 'show' + (type ? ' ' + type : '');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.className = '';
+    }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var cardGrid = document.getElementById('cardGrid');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.getAttribute('data-cat') === activeCat);
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var kwOk = !kw || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    cardGrid.style.display = visible ? '' : 'none';
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  var pageLink = window.location.href.split('#')[0];
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.querySelector('span').textContent = '♡';
+        numEl.textContent = String(Math.max(0, n - 1));
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.querySelector('span').textContent = '♥';
+        numEl.textContent = String(n + 1);
+        toast('感谢回应，小騒孤欢迎已记录你的喜欢', 'ok');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.querySelector('span').textContent = '☆';
+        btn.lastChild.textContent = ' 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.querySelector('span').textContent = '★';
+        btn.lastChild.textContent = ' 已收藏';
+        toast('已收藏，稍后可在本页继续查看', 'ok');
+      }
+    });
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var anchor = card ? (card.querySelector('h3 a') || {}).textContent || '' : '';
+      var link = pageLink + '#columns';
+      copyText(link).then(function(){
+        toast('链接已复制：' + (anchor ? anchor.trim() : '小騒孤欢迎栏目'), 'ok');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接', 'warn');
+      });
+    });
+  });
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = {
+      title: '小騒孤欢迎 · 让每一次到来都被看见',
+      text: '推荐你来看看小騒孤欢迎，这里有欢迎礼仪、访客故事与欢迎信札。',
+      url: pageLink
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        toast('已调起分享', 'ok');
+      }).catch(function(){});
+    }else{
+      copyText(data.url).then(function(){
+        toast('分享链接已复制，可粘贴给朋友', 'ok');
+      }).catch(function(){
+        toast('请手动复制地址栏链接分享', 'warn');
+      });
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        item.classList.remove('open');
+        panel.style.maxHeight = '0px';
+      }else{
+        q.setAttribute('aria-expanded','true');
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 24 + 'px';
+      }
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(panel){
+      panel.style.maxHeight = panel.scrollHeight + 24 + 'px';
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
